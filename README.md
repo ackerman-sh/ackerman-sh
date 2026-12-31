@@ -1,4 +1,4 @@
-![Arul Kumar J](https://raw.githubusercontent.com/ackerman-sh/ackerman-sh/main/banner.svg?v=4)
+![Arul Kumar J](https://raw.githubusercontent.com/ackerman-sh/ackerman-sh/main/banner.svg?v=night-shift-1)
 
 <p align="center"><strong><em>I automate things that take less time than automating them.</em></strong></p>
 
