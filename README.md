@@ -15,27 +15,28 @@ Hi, I’m **Arul**. I work on web apps, developer tools, and application securit
 
 | Project | What it does |
 | :--- | :--- |
-| **[CLI Scheduler](https://github.com/ackerman-sh/cli-scheduler)** | Schedules keyboard input on Linux with an optional check for the target window. |
-| **[Transit Assistant](https://github.com/ackerman-sh/bus_tracking_app)** | Brings live bus locations, nearby stops, and route planning into one dashboard. |
-| **[SOC Alert Dashboard](https://github.com/ackerman-sh/SOCalertSystem)** | Ranks server log events by severity using rules you can inspect. |
+| **[MANTIS CTI](https://github.com/ackerman-sh/mantis-cti)** | Lets analysts trace findings back to the original evidence, review alerts, and export threat intelligence in STIX format. |
+| **[PDF Calibrator](https://github.com/ackerman-sh/pdf-calibrator)** | Maps repeated labels to page coordinates and exports JSON so a form filler knows which “Date” field to use. |
+| **[Internet Monitor](https://github.com/ackerman-sh/linux-network-monitor)** | Records Linux network usage so you can investigate a traffic spike after it’s over. |
 
-[Browse all repositories →](https://github.com/ackerman-sh?tab=repositories)
+[Transit Assistant](https://github.com/ackerman-sh/bus_tracking_app) &nbsp; · &nbsp; [SOC Alert Dashboard](https://github.com/ackerman-sh/SOCalertSystem) &nbsp; · &nbsp; [All repositories →](https://github.com/ackerman-sh?tab=repositories)
 
 ## Things that escalated quickly
 
-> **[MANTIS CTI](https://github.com/ackerman-sh/mantis-cti)** &nbsp; · &nbsp; `Threat intelligence`
+> **[CLI Scheduler](https://github.com/ackerman-sh/cli-scheduler)** &nbsp; · &nbsp; `Linux automation`
 >
-> How do you clean up messy text without changing a URL or a file hash?
+> What if a different window has focus when the timer runs out?
 >
-> That’s one of the problems I worked on in MANTIS CTI. It keeps the original text alongside the cleaned version so an analyst can trace a finding back to its source before exporting it in STIX format.
+> The scheduler can check which window has focus before it types. It also supports position locking on X11 and KDE Plasma 6 Wayland.
 
 ## Things I built because I was annoyed
 
 | The question | The tool |
 | :--- | :--- |
+| Do I have to fill this in every day? | **[Wrkhive ↗](https://lets-automate-wrkhive.onrender.com/)** automates daily task updates, punch-ins, and punch-outs. |
 | What’s eating my RAM? | **[RAM_toolKit](https://github.com/ackerman-sh/RAM_toolKit)** groups Linux processes by systemd service and totals their resident memory. |
-| When did network usage spike? | **[Internet Monitor](https://github.com/ackerman-sh/linux-network-monitor)** keeps a local history and exports reports for a chosen time window. |
-| Which “Date” field? | **[PDF Calibrator](https://github.com/ackerman-sh/pdf-calibrator)** maps repeated labels to their exact positions on a page. |
+| When did network usage spike? | **[Internet Monitor](https://github.com/ackerman-sh/linux-network-monitor)** exports reports for a chosen time window. |
+| Which “Date” field? | **[PDF Calibrator](https://github.com/ackerman-sh/pdf-calibrator)** keeps track of the section, page, and position of each occurrence. |
 
 <a name="workbench"></a>
 ## Currently under construction, emotionally and technically
@@ -58,9 +59,12 @@ The engine and CLI are ready. Search, playlists, queue management, and autoplay 
 <a name="toolbox"></a>
 ## Technologies I’ve voluntarily suffered through
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,js,ts,react,mysql,bash,linux&amp;theme=dark" width="440" alt="Python, Flask, FastAPI, JavaScript, TypeScript, React, MySQL, Bash, Linux">
-</p>
+| Area | Tools |
+| :--- | :--- |
+| **Environment** | <img src="https://skillicons.dev/icons?i=linux" width="34" alt="Linux" title="Linux — Daily development environment"> &nbsp; <img src="https://skillicons.dev/icons?i=bash" width="34" alt="Bash" title="Bash — Shell scripts and automation"> &nbsp; <img src="https://skillicons.dev/icons?i=git" width="34" alt="Git" title="Git — Version control"> &nbsp; <img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub" title="GitHub — Repositories and collaboration"> &nbsp; <img src="https://skillicons.dev/icons?i=docker" width="34" alt="Docker" title="Docker — Containerized services"> &nbsp; <img src="https://skillicons.dev/icons?i=vscode" width="34" alt="VS Code" title="VS Code — Code editing and debugging"> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python" width="34" alt="Python" title="Python — APIs, automation and data processing"> &nbsp; <img src="https://skillicons.dev/icons?i=js" width="34" alt="JavaScript" title="JavaScript — Browser tools and interactive UIs"> &nbsp; <img src="https://skillicons.dev/icons?i=ts" width="34" alt="TypeScript" title="TypeScript — Typed web applications"> &nbsp; <img src="https://skillicons.dev/icons?i=go" width="34" alt="Go" title="Go — Backend services"> &nbsp; <img src="https://skillicons.dev/icons?i=java" width="34" alt="Java" title="Java — Servlets and web apps"> &nbsp; <img src="https://skillicons.dev/icons?i=cs" width="34" alt="C#" title="C# — Desktop utilities"> |
+| **Web** | <img src="https://skillicons.dev/icons?i=fastapi" width="34" alt="FastAPI" title="FastAPI — Python APIs"> &nbsp; <img src="https://skillicons.dev/icons?i=flask" width="34" alt="Flask" title="Flask — Web apps and dashboards"> &nbsp; <img src="https://skillicons.dev/icons?i=react" width="34" alt="React" title="React — Interactive interfaces"> &nbsp; <img src="https://skillicons.dev/icons?i=nodejs" width="34" alt="Node.js" title="Node.js — Server-side JavaScript"> &nbsp; <img src="https://skillicons.dev/icons?i=express" width="34" alt="Express" title="Express — HTTP services"> &nbsp; <img src="https://skillicons.dev/icons?i=vite" width="34" alt="Vite" title="Vite — Frontend development and builds"> |
+| **Data & ML** | <img src="https://skillicons.dev/icons?i=postgres" width="34" alt="PostgreSQL" title="PostgreSQL — Relational storage for MANTIS CTI"> &nbsp; <img src="https://skillicons.dev/icons?i=mysql" width="34" alt="MySQL" title="MySQL — Relational databases"> &nbsp; <img src="https://skillicons.dev/icons?i=sqlite" width="34" alt="SQLite" title="SQLite — Local history and caches"> &nbsp; <img src="https://skillicons.dev/icons?i=mongodb" width="34" alt="MongoDB" title="MongoDB — Document storage"> &nbsp; <img src="https://skillicons.dev/icons?i=firebase" width="34" alt="Firebase" title="Firebase — Web app services"> &nbsp; <img src="https://skillicons.dev/icons?i=tensorflow" width="34" alt="TensorFlow" title="TensorFlow — Neural networks and text classification"> |
 
 ---
 
