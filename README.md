@@ -59,12 +59,33 @@ The engine and CLI are ready. Search, playlists, queue management, and autoplay 
 <a name="toolbox"></a>
 ## Technologies I’ve voluntarily suffered through
 
-| Area | Tools |
-| :--- | :--- |
-| **Environment** | <img src="https://skillicons.dev/icons?i=linux" width="34" alt="Linux" title="Linux — Daily development environment"> &nbsp; <img src="https://skillicons.dev/icons?i=bash" width="34" alt="Bash" title="Bash — Shell scripts and automation"> &nbsp; <img src="https://skillicons.dev/icons?i=git" width="34" alt="Git" title="Git — Version control"> &nbsp; <img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub" title="GitHub — Repositories and collaboration"> &nbsp; <img src="https://skillicons.dev/icons?i=docker" width="34" alt="Docker" title="Docker — Containerized services"> &nbsp; <img src="https://skillicons.dev/icons?i=vscode" width="34" alt="VS Code" title="VS Code — Code editing and debugging"> |
-| **Languages** | <img src="https://skillicons.dev/icons?i=python" width="34" alt="Python" title="Python — APIs, automation and data processing"> &nbsp; <img src="https://skillicons.dev/icons?i=js" width="34" alt="JavaScript" title="JavaScript — Browser tools and interactive UIs"> &nbsp; <img src="https://skillicons.dev/icons?i=ts" width="34" alt="TypeScript" title="TypeScript — Typed web applications"> &nbsp; <img src="https://skillicons.dev/icons?i=go" width="34" alt="Go" title="Go — Backend services"> &nbsp; <img src="https://skillicons.dev/icons?i=java" width="34" alt="Java" title="Java — Servlets and web apps"> &nbsp; <img src="https://skillicons.dev/icons?i=cs" width="34" alt="C#" title="C# — Desktop utilities"> |
-| **Web** | <img src="https://skillicons.dev/icons?i=fastapi" width="34" alt="FastAPI" title="FastAPI — Python APIs"> &nbsp; <img src="https://skillicons.dev/icons?i=flask" width="34" alt="Flask" title="Flask — Web apps and dashboards"> &nbsp; <img src="https://skillicons.dev/icons?i=react" width="34" alt="React" title="React — Interactive interfaces"> &nbsp; <img src="https://skillicons.dev/icons?i=nodejs" width="34" alt="Node.js" title="Node.js — Server-side JavaScript"> &nbsp; <img src="https://skillicons.dev/icons?i=express" width="34" alt="Express" title="Express — HTTP services"> &nbsp; <img src="https://skillicons.dev/icons?i=vite" width="34" alt="Vite" title="Vite — Frontend development and builds"> |
-| **Data & ML** | <img src="https://skillicons.dev/icons?i=postgres" width="34" alt="PostgreSQL" title="PostgreSQL — Relational storage for MANTIS CTI"> &nbsp; <img src="https://skillicons.dev/icons?i=mysql" width="34" alt="MySQL" title="MySQL — Relational databases"> &nbsp; <img src="https://skillicons.dev/icons?i=sqlite" width="34" alt="SQLite" title="SQLite — Local history and caches"> &nbsp; <img src="https://skillicons.dev/icons?i=mongodb" width="34" alt="MongoDB" title="MongoDB — Document storage"> &nbsp; <img src="https://skillicons.dev/icons?i=firebase" width="34" alt="Firebase" title="Firebase — Web app services"> &nbsp; <img src="https://skillicons.dev/icons?i=tensorflow" width="34" alt="TensorFlow" title="TensorFlow — Neural networks and text classification"> |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux" width="34" alt="Linux" title="Linux — Daily development environment">
+  <img src="https://skillicons.dev/icons?i=bash" width="34" alt="Bash" title="Bash — Shell scripts and automation">
+  <img src="https://skillicons.dev/icons?i=git" width="34" alt="Git" title="Git — Version control">
+  <img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub" title="GitHub — Repositories and collaboration">
+  <img src="https://skillicons.dev/icons?i=docker" width="34" alt="Docker" title="Docker — Containerized services">
+  <img src="https://skillicons.dev/icons?i=vscode" width="34" alt="VS Code" title="VS Code — Code editing and debugging">
+  <img src="https://skillicons.dev/icons?i=python" width="34" alt="Python" title="Python — APIs, automation and data processing">
+  <img src="https://skillicons.dev/icons?i=js" width="34" alt="JavaScript" title="JavaScript — Browser tools and interactive UIs">
+  <img src="https://skillicons.dev/icons?i=ts" width="34" alt="TypeScript" title="TypeScript — Typed web applications">
+  <img src="https://skillicons.dev/icons?i=go" width="34" alt="Go" title="Go — Backend services">
+  <img src="https://skillicons.dev/icons?i=java" width="34" alt="Java" title="Java — Servlets and web apps">
+  <img src="https://skillicons.dev/icons?i=cs" width="34" alt="C#" title="C# — Desktop utilities">
+  <br>
+  <img src="https://skillicons.dev/icons?i=fastapi" width="34" alt="FastAPI" title="FastAPI — Python APIs">
+  <img src="https://skillicons.dev/icons?i=flask" width="34" alt="Flask" title="Flask — Web apps and dashboards">
+  <img src="https://skillicons.dev/icons?i=react" width="34" alt="React" title="React — Interactive interfaces">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="34" alt="Node.js" title="Node.js — Server-side JavaScript">
+  <img src="https://skillicons.dev/icons?i=express" width="34" alt="Express" title="Express — HTTP services">
+  <img src="https://skillicons.dev/icons?i=vite" width="34" alt="Vite" title="Vite — Frontend development and builds">
+  <img src="https://skillicons.dev/icons?i=postgres" width="34" alt="PostgreSQL" title="PostgreSQL — Relational storage for MANTIS CTI">
+  <img src="https://skillicons.dev/icons?i=mysql" width="34" alt="MySQL" title="MySQL — Relational databases">
+  <img src="https://skillicons.dev/icons?i=sqlite" width="34" alt="SQLite" title="SQLite — Local history and caches">
+  <img src="https://skillicons.dev/icons?i=mongodb" width="34" alt="MongoDB" title="MongoDB — Document storage">
+  <img src="https://skillicons.dev/icons?i=firebase" width="34" alt="Firebase" title="Firebase — Web app services">
+  <img src="https://skillicons.dev/icons?i=tensorflow" width="34" alt="TensorFlow" title="TensorFlow — Neural networks and text classification">
+</p>
 
 ---
 
