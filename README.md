@@ -1,17 +1,18 @@
-![Arul Kumar J — Security tooling and Linux automation](./banner.svg)
+![Arul Kumar J — I said ONE side project.](./banner.svg)
 
-I build Python tools to help people investigate security alerts and automate repetitive work on Linux. Two questions guide my projects: **What needs attention first?** And **how can someone check what the tool did?**
+Hey, I’m **Arul**. I build web apps, test APIs for security issues, and automate the parts of my day I get tired of doing twice. I usually start with Python on Linux. Where I end up is a separate discussion.
 
-## Selected projects
+I’ve worked on chess, mazes, Sudoku, and crosswords for a learning platform. I also built a chat app that runs in the terminal, because apparently the one thing missing from my terminal was people.
 
-| Project | What it does |
-| --- | --- |
-| [SOC alert prioritization](https://github.com/ackerman-sh/SOCalertSystem) | Scores server log events with explicit rules so analysts can review high-severity alerts first. |
-| [URL threat analysis](https://github.com/ackerman-sh/Phishing-Detection-tool) | Pairs VirusTotal findings with a streamed summary from DeepSeek-R1. |
-| [CLI scheduler](https://github.com/ackerman-sh/cli-scheduler) | Schedules keyboard input on X11 and KDE Plasma 6 Wayland, with optional checks for the target window. |
+## Pick a side quest
 
-## Beyond security
+- **Where’s my bus?** [Transit assistant](https://github.com/ackerman-sh/bus_tracking_app) brings live location sharing, nearby stops, and route planning into one view.
+- **Can I type this later?** [CLI scheduler](https://github.com/ackerman-sh/cli-scheduler) schedules keyboard input on Linux. The tricky bit is making sure the right window gets it.
+- **How did that post land?** [Sentiment analysis](https://github.com/ackerman-sh/SocialMediaPostSentimentAnalysis) takes social media captions from raw text to a model prediction.
+- **Which alert do I check first?** [SOC dashboard](https://github.com/ackerman-sh/SOCalertSystem) ranks server log events by severity using rules you can inspect.
 
-I also work with time series and text. I built a [backtesting dashboard](https://github.com/ackerman-sh/FTtoolBox) to visualize moving-average strategies and a [sentiment analysis app](https://github.com/ackerman-sh/SocialMediaPostSentimentAnalysis) to classify social media captions.
+## Away from my own keyboard
 
-[Connect on LinkedIn](https://www.linkedin.com/in/arul-kumar-a870b5215/) · [Browse all repositories](https://github.com/ackerman-sh?tab=repositories)
+I led a six-person team building a way to spot deceptive design patterns on shopping sites at DPBH 2023. My three-person team took first place at Open Hack Day in Chennai with a phishing detection prototype.
+
+[LinkedIn](https://www.linkedin.com/in/arul-kumar-a870b5215/) · [All projects](https://github.com/ackerman-sh?tab=repositories)
