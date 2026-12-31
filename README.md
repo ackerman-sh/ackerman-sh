@@ -1,28 +1,67 @@
 ![Arul Kumar J](https://raw.githubusercontent.com/ackerman-sh/ackerman-sh/main/banner.svg?v=4)
 
-> I automate things that take less time than automating them.
+<p align="center"><strong><em>I automate things that take less time than automating them.</em></strong></p>
 
-Hey, I’m **Arul**. I work on web apps, developer tools, and application security. Most days I’m on Linux, writing Python or TypeScript. I also like figuring out how games work, which explains the knight and the maze up there.
+<p align="center">
+  <a href="#things-i-actually-shipped"><strong>Projects</strong></a> &nbsp; / &nbsp;
+  <a href="#workbench"><strong>In progress</strong></a> &nbsp; / &nbsp;
+  <a href="#toolbox"><strong>Tech stack</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/arul-kumar-a870b5215/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-### Things I get curious about
+Hi, I’m **Arul**. I work on web apps, developer tools, and application security. Most of my projects start on Linux with Python. Sometimes they end up with a visual editor.
 
-**How much of a backend can you draw?** I’m experimenting with a canvas where you connect modules, check the connections, and generate a Flask or FastAPI project. One question I’m working through is how to show which box on the canvas produced which files.
+## Things I actually shipped
 
-**What makes a maze difficult?** Two players can finish the same maze in the same time and take very different routes. Working on educational games got me interested in pathfinding, scoring, and how to keep puzzles varied. I’ve also worked on chess and crossword generation.
+| Project | What it does |
+| :--- | :--- |
+| **[CLI Scheduler](https://github.com/ackerman-sh/cli-scheduler)** | Schedules keyboard input on Linux with an optional check for the target window. |
+| **[Transit Assistant](https://github.com/ackerman-sh/bus_tracking_app)** | Brings live bus locations, nearby stops, and route planning into one dashboard. |
+| **[SOC Alert Dashboard](https://github.com/ackerman-sh/SOCalertSystem)** | Ranks server log events by severity using rules you can inspect. |
 
-**What does an empty field mean?** In a billing editor, someone might clear a label on purpose. Load the default every time the field is empty and the label comes right back. That’s one of the little details I’ve run into working on business software.
+[Browse all repositories →](https://github.com/ackerman-sh?tab=repositories)
 
-### Around my repositories
+## Things that escalated quickly
 
-| Project | A detail worth exploring |
-| --- | --- |
-| [CLI Scheduler](https://github.com/ackerman-sh/cli-scheduler) | Scheduling a keystroke is the easy part. What if another window has focus when the timer runs out? |
-| [Transit assistant](https://github.com/ackerman-sh/bus_tracking_app) | Combines live bus locations with nearby stops and route planning in one dashboard. |
-| [Sentiment analysis](https://github.com/ackerman-sh/SocialMediaPostSentimentAnalysis) | Follows a caption from text cleanup through to a sentiment prediction. |
-| [SOC alert dashboard](https://github.com/ackerman-sh/SOCalertSystem) | Uses rules to score server log events so you can see why one alert ranks above another. |
+> **MANTIS CTI** &nbsp; · &nbsp; `Threat intelligence`
+>
+> How do you clean up messy text without changing a URL or a file hash?
+>
+> That’s one of the problems I worked on in MANTIS CTI. It keeps the original text alongside the cleaned version so an analyst can trace a finding back to its source before exporting it in STIX format.
 
-### Hackathons
+## Things I built because I was annoyed
 
-At DPBH 2023, I led a six-person team working on ways to spot deceptive design patterns in online stores. At Open Hack Day in Chennai, my three-person team took first place with a phishing detection prototype.
+| The question | The tool |
+| :--- | :--- |
+| What’s eating my RAM? | **RAM_toolKit** groups Linux processes by systemd service and totals their resident memory. |
+| When did network usage spike? | **Internet Monitor** keeps a local history and exports reports for a chosen time window. |
+| Which “Date” field? | **PDF Calibrator** maps repeated labels to their exact positions on a page. |
 
-[Browse all repositories](https://github.com/ackerman-sh?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/arul-kumar-a870b5215/)
+<a name="workbench"></a>
+## Currently under construction, emotionally and technically
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>No-Code Backend Generator</strong><br><br>
+Connect modules on a canvas, validate the diagram, and preview the files for a Flask or FastAPI project.
+<br><br><code>Visual editor</code> <code>Code generation</code>
+</td>
+<td width="50%" valign="top">
+<strong>YTmusicMOD</strong><br><br>
+The engine and CLI are ready. Search, playlists, queue management, and autoplay are in place. The full app is still in progress.
+<br><br><code>Engine</code> <code>CLI</code>
+</td>
+</tr>
+</table>
+
+<a name="toolbox"></a>
+## Technologies I’ve voluntarily suffered through
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,js,ts,react,mysql,bash,linux&amp;theme=dark" width="440" alt="Python, Flask, FastAPI, JavaScript, TypeScript, React, MySQL, Bash, Linux">
+</p>
+
+---
+
+<p align="center"><em>Occasionally, I touch grass...</em> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/arul-kumar-a870b5215/">LinkedIn ↗</a></p>
