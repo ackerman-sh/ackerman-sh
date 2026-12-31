@@ -1,18 +1,28 @@
-![Arul Kumar J — I said ONE side project.](./banner.svg)
+![Arul Kumar J — I automated bedtime.](./banner.svg)
 
-Hey, I’m **Arul**. I build web apps, test APIs for security issues, and automate the parts of my day I get tired of doing twice. I usually start with Python on Linux. Where I end up is a separate discussion.
+I wanted to go to sleep. Codex had hit its usage limit, and when the limit reset, someone would have to type `resume` and hit Enter.
 
-I’ve worked on chess, mazes, Sudoku, and crosswords for a learning platform. I also built a chat app that runs in the terminal, because apparently the one thing missing from my terminal was people.
+So I built [a terminal dashboard](https://github.com/ackerman-sh/cli-scheduler) to do it for me. Then I had to figure out how to keep it from typing into the wrong window.
 
-## Pick a side quest
+**Anyway, I’m Arul.** I build web apps, developer tools, and the occasional game. I usually start with Python on Linux. Lately, I’ve also been working with TypeScript, Go, and Kotlin.
 
-- **Where’s my bus?** [Transit assistant](https://github.com/ackerman-sh/bus_tracking_app) brings live location sharing, nearby stops, and route planning into one view.
-- **Can I type this later?** [CLI scheduler](https://github.com/ackerman-sh/cli-scheduler) schedules keyboard input on Linux. The tricky bit is making sure the right window gets it.
-- **How did that post land?** [Sentiment analysis](https://github.com/ackerman-sh/SocialMediaPostSentimentAnalysis) takes social media captions from raw text to a model prediction.
-- **Which alert do I check first?** [SOC dashboard](https://github.com/ackerman-sh/SOCalertSystem) ranks server log events by severity using rules you can inspect.
+## What I build
 
-## Away from my own keyboard
+- **Tools for building other tools.** I’m working on a visual editor that turns a diagram into a Flask or FastAPI backend. Another experiment packages a website as an Android app.
+- **Software for the messy bits of running a business.** I’ve worked on inventory, payment reconciliation, and invoice editors where leaving a field blank on purpose is different from forgetting to fill it in.
+- **Games for learning.** I’ve worked on chess, crossword generation, and maze scoring. Somewhere along the way I also put an entire arcade shooter in a file called `k.py`.
 
-I led a six-person team building a way to spot deceptive design patterns on shopping sites at DPBH 2023. My three-person team took first place at Open Hack Day in Chennai with a phishing detection prototype.
+## A few things you can try
 
-[LinkedIn](https://www.linkedin.com/in/arul-kumar-a870b5215/) · [All projects](https://github.com/ackerman-sh?tab=repositories)
+| If you’ve ever wondered… | Here’s what I built |
+| --- | --- |
+| Where’s my bus? | [Transit assistant](https://github.com/ackerman-sh/bus_tracking_app) for live location sharing, route planning, and nearby stops |
+| How did that caption come across? | [Sentiment analyzer](https://github.com/ackerman-sh/SocialMediaPostSentimentAnalysis) that classifies social media captions |
+| Which alert needs attention first? | [Log analysis dashboard](https://github.com/ackerman-sh/SOCalertSystem) that ranks events using rules you can inspect |
+| Would that trading strategy have worked? | [Backtesting dashboard](https://github.com/ackerman-sh/FTtoolBox) for exploring moving averages on historical prices |
+
+## Team projects
+
+I led a six-person team at DPBH 2023 working on detecting deceptive design patterns in online stores. At Open Hack Day in Chennai, my three-person team won first place with a phishing detection prototype.
+
+[LinkedIn](https://www.linkedin.com/in/arul-kumar-a870b5215/) · [Browse my repositories](https://github.com/ackerman-sh?tab=repositories)

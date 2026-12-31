@@ -1,27 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286">
-<title>Arul Kumar J — I said ONE side project.</title>
+<title>Arul Kumar J — I automated bedtime.</title>
 <defs>
   <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.7" fill="#393749"/></pattern>
-  <pattern id="board" width="72" height="72" patternUnits="userSpaceOnUse"><path fill="#b9a3ff" d="M0 0h72v72H0z"/><path fill="#463769" d="M0 0h36v36H0zM36 36h36v36H36z"/></pattern>
 </defs>
 <rect width="1200" height="286" rx="20" fill="#191824"/>
 <rect width="1200" height="286" rx="20" fill="url(#dots)"/>
 <g font-family="DejaVu Sans, sans-serif" font-weight="bold">
   <text x="52" y="72" font-family="monospace" font-size="28" fill="#bbf876">@ackerman-sh</text>
   <text x="46" y="166" font-size="94" letter-spacing="-4" fill="#fff6df">Arul Kumar J</text>
-  <text x="54" y="236" font-size="36" fill="#fff6df">I said <tspan fill="#ff967c">ONE</tspan> side project.</text>
-  <path d="M171 249q42-10 89-5l-70 10" stroke="#ff967c" stroke-width="4" fill="none"/>
+  <text x="54" y="236" font-size="36" fill="#fff6df">I automated <tspan fill="#ff967c">bedtime.</tspan></text>
+  <path d="M318 249q84-10 169-5l-130 10" stroke="#ff967c" stroke-width="4" fill="none"/>
 </g>
-<g transform="translate(750 50) rotate(-10 90 90)">
-  <rect x="-7" y="-7" width="194" height="194" rx="8" fill="#171320" stroke="#ede2ff" stroke-width="4"/>
-  <path fill="url(#board)" d="M0 0h180v180H0z"/>
-  <path d="M40 148v-13h100v13zM48 126q1-23 30-43l-15 2-16 11-16-15 36-44-4-19 25 12q50 4 47 96z" fill="#fff6df" stroke="#191824" stroke-linejoin="round" stroke-width="7"/>
-  <circle cx="76" cy="54" r="5" fill="#191824"/>
+<g transform="rotate(-5 928 145)">
+  <rect x="760" y="69" width="349" height="170" rx="16" fill="#ad96ff"/>
+  <rect x="747" y="55" width="349" height="170" rx="16" fill="#252338" stroke="#fff6df" stroke-width="5"/>
+  <path d="M747 103H1096" stroke="#fff6df" stroke-width="4"/>
+  <circle cx="777" cy="79" r="8" fill="#ff967c"/><circle cx="804" cy="79" r="8" fill="#fff6df"/><circle cx="831" cy="79" r="8" fill="#bbf876"/>
+  <text x="772" y="181" font-family="monospace" font-weight="bold" font-size="45" fill="#bbf876">&gt; resume</text>
+  <path d="M1008 175h39v-25m-39 25 14-14m-14 14 14 14" fill="none" stroke="#ff967c" stroke-linejoin="round" stroke-width="6"/>
 </g>
-<g transform="translate(940 38) rotate(8 96 75)">
-  <rect width="192" height="152" rx="12" fill="#bbf876" stroke="#191824" stroke-width="8"/>
-  <path d="M5 33h182M18 18h8m9 0h8m9 0h8M31 62v31h31v28m0-87v28h34v31h33V63h31m-65 58h65V93" stroke="#191824" fill="none" stroke-width="8"/>
-</g>
-<path d="M1027 164l12 97 23-25 21 36 22-13-22-35 34-7z" fill="#ff967c" stroke="#191824" stroke-width="7" stroke-linejoin="round"/>
-<path d="M692 52q0 34 33 34-33 0-33 34 0-34-33-34 33 0 33-34M1142 200q0 22 22 22-22 0-22 22 0-22-22-22 22 0 22-22" fill="#fff6df"/>
+<path d="M1108 15a55 55 0 1 0 61 74 56 56 0 0 1-61-74" fill="#ffe187" stroke="#191824" stroke-width="6"/>
+<path d="M692 52q0 34 33 34-33 0-33 34 0-34-33-34 33 0 33-34M1142 195q0 22 22 22-22 0-22 22 0-22-22-22 22 0 22-22" fill="#fff6df"/>
 </svg>
