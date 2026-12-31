@@ -1,4 +1,4 @@
-![Arul Kumar J · @ackerman-sh](./banner.svg)
+![Arul Kumar J](https://raw.githubusercontent.com/ackerman-sh/ackerman-sh/main/banner.svg?v=4)
 
 Hi, I’m Arul. I work mostly on web apps and automation, usually with Python on Linux. I’m also interested in application security and how games work under the hood.
 
