@@ -23,7 +23,7 @@ Hi, I’m **Arul**. I work on web apps, developer tools, and application securit
 
 ## Things that escalated quickly
 
-> **MANTIS CTI** &nbsp; · &nbsp; `Threat intelligence`
+> **[MANTIS CTI](https://github.com/ackerman-sh/mantis-cti)** &nbsp; · &nbsp; `Threat intelligence`
 >
 > How do you clean up messy text without changing a URL or a file hash?
 >
@@ -33,9 +33,9 @@ Hi, I’m **Arul**. I work on web apps, developer tools, and application securit
 
 | The question | The tool |
 | :--- | :--- |
-| What’s eating my RAM? | **RAM_toolKit** groups Linux processes by systemd service and totals their resident memory. |
-| When did network usage spike? | **Internet Monitor** keeps a local history and exports reports for a chosen time window. |
-| Which “Date” field? | **PDF Calibrator** maps repeated labels to their exact positions on a page. |
+| What’s eating my RAM? | **[RAM_toolKit](https://github.com/ackerman-sh/RAM_toolKit)** groups Linux processes by systemd service and totals their resident memory. |
+| When did network usage spike? | **[Internet Monitor](https://github.com/ackerman-sh/linux-network-monitor)** keeps a local history and exports reports for a chosen time window. |
+| Which “Date” field? | **[PDF Calibrator](https://github.com/ackerman-sh/pdf-calibrator)** maps repeated labels to their exact positions on a page. |
 
 <a name="workbench"></a>
 ## Currently under construction, emotionally and technically
@@ -43,12 +43,12 @@ Hi, I’m **Arul**. I work on web apps, developer tools, and application securit
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong>No-Code Backend Generator</strong><br><br>
+<strong><a href="https://github.com/ackerman-sh/nocode-backend-generator">No-Code Backend Generator</a></strong><br><br>
 Connect modules on a canvas, validate the diagram, and preview the files for a Flask or FastAPI project.
 <br><br><code>Visual editor</code> <code>Code generation</code>
 </td>
 <td width="50%" valign="top">
-<strong>YTmusicMOD</strong><br><br>
+<strong><a href="https://github.com/ackerman-sh/YTmusicMOD">YTmusicMOD</a></strong><br><br>
 The engine and CLI are ready. Search, playlists, queue management, and autoplay are in place. The full app is still in progress.
 <br><br><code>Engine</code> <code>CLI</code>
 </td>
